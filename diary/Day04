@@ -1,0 +1,16 @@
+Day 4 — Comprehensive Feature Planning & Screen Inventory
+Activities & Execution:
+
+Mapped functional requirements into a modular 17-screen application architecture divided into four logical tiers:
+
+Core Security & Triage Operations: Dashboard, Scan Centre, Scan Results, Analytics.
+
+Threat Intelligence & Monitoring: Incident Logs, Threat Hunt, Vulnerabilities, Notification Logs.
+
+Awareness & Rapid Response: Learning Centre, Emergency Help.
+
+Account Management & System Configuration: Login, Sign Up, Forgot Password, Reset Password, User Profile, Settings, Integrations.
+
+Defined primary widgets, data inputs, and expected user actions for each screen prior to wireframing.
+
+Deliverable / Outcome: Complete 17-screen functional specification and module breakdown matrix.
