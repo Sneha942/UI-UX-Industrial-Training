@@ -1,0 +1,12 @@
+# Day 5 — User Flow Mapping and Information Architecture
+Activities & Execution
+* Mapped end-to-end user journeys covering onboarding, primary threat inspection, investigation, and emergency escalation:
+  * Onboarding Flow: Login / Sign Up → Dashboard (with parallel recovery path via Forgot Password → Reset Password).
+  * Core Verification Flow: Dashboard → Scan Centre (Website / Message / File input) → Scan Results → Recommended Actions / Back to Dashboard.
+  * Monitoring & Investigation Flow: Dashboard ↔ Analytics / Incident Logs / Threat Hunt / Vulnerabilities.
+  * Support & Education Flow: Persistent access to Learning Centre and Emergency Help.
+* Designed a persistent left-hand navigation sidebar paired with a top utility header (search, notifications, profile access) to maintain spatial orientation across deep screens.
+
+# Deliverable / Outcome
+End-to-end user flow diagrams and global navigation skeleton finalized.
+
