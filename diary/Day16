@@ -1,0 +1,22 @@
+# Day 16: High-Fidelity Design: Scan Centre and Scan Result
+
+**Summary:** Designed the main scanning feature.
+
+## Work done
+- Designed Scan Centre with website, message and file scanners
+- Added the recent scans table and the Stay Protected tip
+- Designed Scan Result with verdict banner, four threat analysis cards and recommended actions
+- Added buttons: Scan Another Link, Back to Dashboard and Download Report
+
+## Tools used
+Figma
+
+## Outcome
+Scan Centre and Scan Result screens completed.
+
+## Screens designed today
+
+![scan](../images/scan.png)
+
+![result](../images/result.png)
+
