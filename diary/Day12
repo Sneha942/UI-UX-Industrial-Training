@@ -1,0 +1,16 @@
+# Day 12: Component Library
+
+**Summary:** Built reusable UI components.
+
+## Work done
+- Created sidebar items, search field, drop-downs and buttons
+- Created summary cards, status badges (Critical, High, Medium, Low, Success), toggles and table rows
+- Created donut chart, progress bar and banner components
+- Added variants for different states
+
+## Tools used
+Figma
+
+## Outcome
+Component library completed and linked to styles.
+
