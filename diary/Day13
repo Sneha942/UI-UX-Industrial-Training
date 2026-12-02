@@ -1,0 +1,23 @@
+# Day 13: High-Fidelity Design: Login, Sign Up and Dashboard
+
+**Summary:** Designed the first final screens.
+
+## Work done
+- Designed the Login and Sign Up screens with the shield illustration and social sign-in options
+- Designed the Dashboard with 4 summary cards, activity chart, threat distribution, logs and security status bars
+- Used colour only for meaning: red, amber, green and blue
+- Checked contrast and alignment
+
+## Tools used
+Figma
+
+## Outcome
+Login/Sign Up and Dashboard screens completed.
+
+## Screens designed today
+
+![login](../images/login.png)
+
+![dashboard](../images/dashboard.png)
+
+
