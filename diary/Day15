@@ -1,0 +1,22 @@
+# Day 15: High-Fidelity Design: Threat Hunt and Vulnerabilities
+
+**Summary:** Designed the investigation screens.
+
+## Work done
+- Designed Threat Hunt with IP, domain, hash and email search inputs
+- Added the recent investigations table and the Threat Intelligence panel
+- Designed Vulnerabilities with a distribution donut chart and recent vulnerabilities table
+- Added recommended security actions
+
+## Tools used
+Figma
+
+## Outcome
+Threat Hunt and Vulnerabilities screens completed.
+
+## Screens designed today
+
+![threat](../images/threat.png)
+
+![vuln](../images/vuln.png)
+
