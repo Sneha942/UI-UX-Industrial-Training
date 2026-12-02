@@ -1,16 +1,16 @@
-Day 4 — Comprehensive Feature Planning & Screen Inventory
-Activities & Execution:
+# Day 4: Project Selection and Problem Definition
 
-Mapped functional requirements into a modular 17-screen application architecture divided into four logical tiers:
+**Summary:** Selected the CyberShield project and defined the problem to solve.
 
-Core Security & Triage Operations: Dashboard, Scan Centre, Scan Results, Analytics.
+## Work done
+- Studied common cyber threats: phishing, malware, ransomware and online fraud
+- Identified why ordinary users find security tools difficult
+- Wrote the problem statement: how to give beginners and experts one simple security dashboard
+- Listed the project objectives and expected features
 
-Threat Intelligence & Monitoring: Incident Logs, Threat Hunt, Vulnerabilities, Notification Logs.
+## Tools used
+Figma, FigJam
 
-Awareness & Rapid Response: Learning Centre, Emergency Help.
+## Outcome
+Project title and problem statement finalised: CyberShield, Stay Safe, Stay Secure.
 
-Account Management & System Configuration: Login, Sign Up, Forgot Password, Reset Password, User Profile, Settings, Integrations.
-
-Defined primary widgets, data inputs, and expected user actions for each screen prior to wireframing.
-
-Deliverable / Outcome: Complete 17-screen functional specification and module breakdown matrix.
