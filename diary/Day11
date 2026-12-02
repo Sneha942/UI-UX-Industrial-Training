@@ -1,0 +1,16 @@
+# Day 11: Style Guide: Colours, Typography and Grid
+
+**Summary:** Created the visual style of the product.
+
+## Work done
+- Selected a dark theme suitable for security tools
+- Defined colours: primary blue #2563EB, canvas #090D16, panels #131B2E, success green #10B981, danger red #EF4444 and warning amber
+- Selected the Inter font and a type scale
+- Defined the 8-point spacing system and corner radius
+
+## Tools used
+Figma
+
+## Outcome
+Style guide completed with colour and text styles in Figma.
+
