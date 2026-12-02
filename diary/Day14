@@ -1,0 +1,22 @@
+# Day 14: High-Fidelity Design: Notification Logs and Incident Logs
+
+**Summary:** Designed the monitoring screens.
+
+## Work done
+- Designed Notification Logs with summary cards, filters, history table and settings panel
+- Designed Incident Logs with filters, severity and status badges and pagination
+- Used the same page pattern as the dashboard for consistency
+- Added banners with helpful actions
+
+## Tools used
+Figma
+
+## Outcome
+Notification Logs and Incident Logs completed.
+
+## Screens designed today
+
+![notif](../images/notif.png)
+
+![incident](../images/incident.png)
+
