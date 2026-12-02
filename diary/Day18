@@ -1,0 +1,22 @@
+# Day 18: High-Fidelity Design: Settings and Integrations, Prototype
+
+**Summary:** Completed the last screens and linked the prototype.
+
+## Work done
+- Designed Settings with profile, security, notification, privacy and appearance cards
+- Designed Integrations with tool cards, status pills and activity table
+- Connected all 12 screens in Figma prototype mode
+- Added navigation from the sidebar, back arrows and scan flow
+
+## Tools used
+Figma
+
+## Outcome
+All 12 screens finished and the interactive prototype completed.
+
+## Screens designed today
+
+![settings](../images/settings.png)
+
+![integ](../images/integ.png)
+
