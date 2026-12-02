@@ -1,0 +1,20 @@
+# Day 8: User Flows and Feature List
+
+**Summary:** Planned how users move through the product.
+
+## Work done
+- Prepared the main user flow: Login, Dashboard, Scan Centre, Scan Result, Recommended Actions
+- Planned flows for incident review, learning and emergency help
+- Finalised the list of 12 screens
+- Defined the content needed on each screen
+
+## Tools used
+ Figma
+
+## Outcome
+User flow diagram and screen list completed.
+
+## Screens designed today
+
+![userflow](../images/userflow.png)
+
