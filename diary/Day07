@@ -1,0 +1,21 @@
+# Day 7: Information Architecture and Sitemap
+
+**Summary:** Organised all features into a simple navigation structure.
+
+## Work done
+- Listed all pages of the product
+- Grouped pages into Overview, Investigate, Tools and Admin
+- Kept navigation to only two levels for easy learning
+- Drew the sitemap
+
+## Tools used
+FigJam, Figma
+
+## Outcome
+Sitemap approved by the mentor.
+
+## Screens designed today
+
+![sitemap](../images/sitemap.png)
+
+
