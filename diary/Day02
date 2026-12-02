@@ -1,12 +1,18 @@
-Day 2 — Problem Discovery and Threat Landscape Analysis
-Activities & Execution:
+# Day 2: Figma Basics
 
-Conducted structured problem analysis covering everyday digital vulnerabilities faced by students, working professionals, and non-technical households.
+**Summary:** Learned the basic tools of Figma needed for screen design.
 
-Cataloged high-frequency attack vectors to ground the platform's feature set: credential phishing, malicious URLs, trojan/malware attachments, ransomware delivery, weak password reuse, social engineering pretexts, UPI/financial scams, and identity theft.
+## Work done
+- Practised frames, rectangles, ellipses, lines and text
+- Learned layers, grouping, alignment and the 8-point spacing grid
+- Practised colour fills, borders, corner radius and shadows
+- Designed a small practice card and button
 
-Analyzed cognitive and interface barriers that prevent users from recognizing threats—such as deceptive domain lookalikes, urgency-driven SMS/WhatsApp lures, and overly technical security warnings that induce alert fatigue.
+## Tools used
+Figma
 
-Synthesized findings into a formal problem statement highlighting the gap between enterprise-grade security dashboards and overly simplistic consumer antivirus tools.
+## Outcome
+Able to create simple shapes and layouts in Figma.
 
-Deliverable / Outcome: Documented problem statement and categorized threat taxonomy informing platform requirements.
+---
+
